@@ -1,0 +1,15 @@
+[
+  { "name": "Almonds", "category": "Nuts", "price": 900 },
+  { "name": "Cashews", "category": "Nuts", "price": 1000 },
+  { "name": "Pistachios", "category": "Nuts", "price": 1400 },
+  { "name": "Medjool Dates", "category": "Dates", "price": 1200 },
+  { "name": "Almond Stuffed Dates", "category": "Stuffed Dates", "price": 1100 },
+  { "name": "Dried Figs", "category": "Dry Fruits", "price": 1300 },
+  { "name": "Dried Apricots", "category": "Dry Fruits", "price": 800 },
+  { "name": "Pumpkin Seeds", "category": "Seeds", "price": 700 },
+  { "name": "Cardamom", "category": "Spices", "price": 3000 },
+  { "name": "Turmeric Powder", "category": "Natural Spice Powders", "price": 400 },
+  { "name": "Assorted Gift Box", "category": "Gourmet Collection", "price": 1800 },
+  { "name": "Chocolate Almonds", "category": "Exclusive Confectionery", "price": 1500 },
+  { "name": "Roasted Trail Mix", "category": "Snacks", "price": 850 }
+]
